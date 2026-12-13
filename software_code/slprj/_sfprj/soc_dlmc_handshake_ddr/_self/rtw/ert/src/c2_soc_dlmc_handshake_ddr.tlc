@@ -1,0 +1,74 @@
+%implements "chartSource" "C"
+%function ChartConfig(block, system) void
+  %createrecord chartConfiguration { ...
+          executeAtInitialization  0 ...
+  }
+  %return chartConfiguration
+%endfunction
+%function ChartDataMap(block, system) void
+  %createrecord ChartDataElements {\
+    NumChartData   8 \
+    ChartDataDefaults {\
+      RecordType   "ChartData"\
+      Dimensions   []\
+      IsTestPoint  0\
+    }\
+    ChartData {\
+      Name         "state"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "soc_dlmc_handshake_ddr:624:300-305"\
+    }\
+    ChartData {\
+      Name         "cnt"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "soc_dlmc_handshake_ddr:624:306-309"\
+    }\
+    ChartData {\
+      Name         "rdaddr"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "soc_dlmc_handshake_ddr:624:310-316"\
+    }\
+    ChartData {\
+      Name         "rdavalid"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "soc_dlmc_handshake_ddr:624:317-325"\
+    }\
+    ChartData {\
+      Name         "b_inputValid"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "soc_dlmc_handshake_ddr:624:326-338"\
+    }\
+    ChartData {\
+      Name         "b_inputSize"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "soc_dlmc_handshake_ddr:624:339-350"\
+    }\
+    ChartData {\
+      Name         "b_inputAddr"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "soc_dlmc_handshake_ddr:624:351-362"\
+    }\
+    ChartData {\
+      Name         "all_valid"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "soc_dlmc_handshake_ddr:624:363-372"\
+    }\
+  }
+  %return ChartDataElements
+%endfunction

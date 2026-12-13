@@ -1,0 +1,53 @@
+%implements "chartSource" "C"
+%function ChartConfig(block, system) void
+  %createrecord chartConfiguration { ...
+          executeAtInitialization  0 ...
+  }
+  %return chartConfiguration
+%endfunction
+%function ChartDataMap(block, system) void
+  %createrecord ChartDataElements {\
+    NumChartData   5 \
+    ChartDataDefaults {\
+      RecordType   "ChartData"\
+      Dimensions   []\
+      IsTestPoint  0\
+    }\
+    ChartData {\
+      Name         "wstate"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "soc_dlmc_handshake_ddr:761:308-314"\
+    }\
+    ChartData {\
+      Name         "burst_stop"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "soc_dlmc_handshake_ddr:761:315-325"\
+    }\
+    ChartData {\
+      Name         "burst_count"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "soc_dlmc_handshake_ddr:761:326-337"\
+    }\
+    ChartData {\
+      Name         "burst_wr_addr"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "soc_dlmc_handshake_ddr:761:338-351"\
+    }\
+    ChartData {\
+      Name         "wasted_cycle_count"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "soc_dlmc_handshake_ddr:761:352-370"\
+    }\
+  }
+  %return ChartDataElements
+%endfunction

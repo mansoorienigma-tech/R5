@@ -1,0 +1,67 @@
+%implements "chartSource" "C"
+%function ChartConfig(block, system) void
+  %createrecord chartConfiguration { ...
+          executeAtInitialization  0 ...
+  }
+  %return chartConfiguration
+%endfunction
+%function ChartDataMap(block, system) void
+  %createrecord ChartDataElements {\
+    NumChartData   7 \
+    ChartDataDefaults {\
+      RecordType   "ChartData"\
+      Dimensions   []\
+      IsTestPoint  0\
+    }\
+    ChartData {\
+      Name         "state"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "soc_dlmc_handshake_ddr:644:197-202"\
+    }\
+    ChartData {\
+      Name         "cnt"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "soc_dlmc_handshake_ddr:644:203-206"\
+    }\
+    ChartData {\
+      Name         "numdata"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "soc_dlmc_handshake_ddr:644:207-214"\
+    }\
+    ChartData {\
+      Name         "wrdata"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "soc_dlmc_handshake_ddr:644:215-221"\
+    }\
+    ChartData {\
+      Name         "wraddr"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "soc_dlmc_handshake_ddr:644:222-228"\
+    }\
+    ChartData {\
+      Name         "wrvalid"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "soc_dlmc_handshake_ddr:644:229-236"\
+    }\
+    ChartData {\
+      Name         "wrdone"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "soc_dlmc_handshake_ddr:644:237-243"\
+    }\
+  }
+  %return ChartDataElements
+%endfunction
